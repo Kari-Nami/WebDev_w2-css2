@@ -4,13 +4,20 @@ body {
     padding: 0;
     margin: 0;
     color: #252549;
-    width: 100%;
 }
+h1 { transition: all ease-in-out 200ms; }
+h1:hover, h2:hover {
+    color: #000000;
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    font-size: 2.5rem;
+}
+
+h2 { transition: all ease-in-out 200ms; }
 
 header, footer {
     text-align: center;
     background-color: #9191cd;
-    padding: 10px;
+    padding: 10px 0;
 }
 
 footer {
@@ -20,17 +27,44 @@ footer {
     width: 100vw;
 }
 
-section {
+section { transition: all ease-in-out 200ms; }
+section:hover h2{
+    color: #000000;
+    text-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    font-size: 2rem;
+}
+
+.biography {
     margin: 10px;
     padding: 10px 20px;
     background-color: white;
     border-radius: 10px;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
 }
-section:hover {
+.biography:hover {
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    background-color: #f7f6fb;
+    color: #000000;
+}
+
+.achievements {
+    margin: 10px;
+    padding: 10px 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.achievements:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    background-color: #f7f6fb;
+    color: #000000;
 }
 
 li {
     padding: 5px;
+}
+
+.content {
+    max-width: 100%;
+    margin: auto;
 }
